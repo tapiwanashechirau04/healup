@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "853932232656",
+    "project_id": "database-f31ec",
+    "storage_bucket": "database-f31ec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:853932232656:android:b00134dfa5af74c6caf3d5",
+        "android_client_info": {
+          "package_name": "com.example.healup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC116ueP41_XhCp7tpgo3HEGO5GYV1bZ5g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
